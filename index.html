@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neo | Game Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="loader-mark">NEO</div>
+    <p id="loadingMessage">Warming up the arcade...</p>
+    <div class="load-track"><span></span></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">N</span> NEO</a>
+    <nav>
+      <a href="#games">Games</a>
+      <a href="#customize">Customize</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="theme-toggle" id="quickTheme">Change theme</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR ARCADE STARTS HERE</p>
+        <h1>Welcome to <span>Neo.</span></h1>
+        <p class="hero-sub">A collection of quick games, all built right into the page.</p>
+        <a class="primary-btn" href="#games">Browse games <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="arcade-card"><span>NEO ARCADE</span><strong>PLAY<br>MORE.</strong><i>✦ ✦ ✦</i></div>
+      </div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE GAME ROOM</p><h2>Pick a game</h2></div>
+        <span class="game-count">04 GAMES</span>
+      </div>
+      <div class="game-grid">
+        <article class="game-card">
+          <div class="game-art snake-art"><span>🐍</span><small>ARCADE</small></div>
+          <div class="game-info"><div><h3>Neon Snake</h3><p>Eat, grow, and don't crash.</p></div><button data-game="snake">Play <span>→</span></button></div>
+        </article>
+        <article class="game-card">
+          <div class="game-art tiles-art"><span>2048</span><small>PUZZLE</small></div>
+          <div class="game-info"><div><h3>2048</h3><p>Combine tiles to reach 2048.</p></div><button data-game="2048">Play <span>→</span></button></div>
+        </article>
+        <article class="game-card">
+          <div class="game-art memory-art"><span>✦ ♡ ✦</span><small>MEMORY</small></div>
+          <div class="game-info"><div><h3>Memory Match</h3><p>Find all matching pairs.</p></div><button data-game="memory">Play <span>→</span></button></div>
+        </article>
+        <article class="game-card">
+          <div class="game-art click-art"><span>＋</span><small>CLICKER</small></div>
+          <div class="game-info"><div><h3>Star Clicker</h3><p>Click to stack up stars.</p></div><button data-game="clicker">Play <span>→</span></button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section customize" id="customize">
+      <div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>Customize Neo</h2></div></div>
+      <div class="settings-grid">
+        <div class="setting-panel">
+          <h3>Choose a theme</h3><p>Switch the look whenever you want.</p>
+          <div class="theme-options">
+            <button class="theme-choice active" data-theme="violet"><i class="swatch violet"></i>Violet</button>
+            <button class="theme-choice" data-theme="ocean"><i class="swatch ocean"></i>Ocean</button>
+            <button class="theme-choice" data-theme="ember"><i class="swatch ember"></i>Ember</button>
+            <button class="theme-choice" data-theme="mint"><i class="swatch mint"></i>Mint</button>
+          </div>
+        </div>
+        <div class="setting-panel">
+          <h3>Loading messages</h3><p>Add your own messages to the loading screen.</p>
+          <div class="message-row"><input id="messageInput" maxlength="70" placeholder="e.g. Charging the pixels..."><button id="addMessage">Add</button></div>
+          <ul id="messageList" class="message-list"></ul>
+          <p class="tiny-note">Your custom messages stay saved in this browser.</p>
+        </div>
+      </div>
+    </section>
+    <section class="about section" id="about"><p class="eyebrow">ABOUT NEO</p><h2>Small games. Big breaks.</h2><p>Neo is a lightweight browser arcade. The games in this starter pack are included locally—no external game sites needed.</p></section>
+  </main>
+
+  <div class="modal hidden" id="gameModal">
+    <div class="game-window">
+      <div class="game-window-head"><div><span class="live-dot"></span><strong id="gameTitle">Game</strong></div><button id="closeGame" aria-label="Close">✕</button></div>
+      <div id="gameContent" class="game-content"></div>
+    </div>
+  </div>
+  <footer><span>NEO ARCADE</span><span>Built for the next high score.</span></footer>
+  <script src="games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
