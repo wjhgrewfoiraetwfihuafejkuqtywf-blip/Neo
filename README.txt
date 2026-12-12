@@ -1,21 +1,30 @@
-# Neo — Browser Game Hub
+NEO — GAME LAUNCHPAD
 
-A beginner-friendly, static game website. All four starter games are coded into the project and run inside the Neo page.
+This is the NEO rebrand of the NEO launchpad project.
 
-## Included
-- Neon Snake
-- 2048
-- Memory Match
-- Star Clicker
-- Four color themes: Violet, Ocean, Ember, Mint
-- Custom loading messages (saved in the browser)
+INCLUDED
+- Full game library (82 game cards) with search and category filters.
+- Featured games, recently played, and favorites saved in this browser.
+- Built-in local arcade games: Snake, Pong, Breakout, Memory, Dodge, and Reaction.
+- Seasonal themes and automatic holiday theme selection.
+- SoundCloud player.
+- Custom loading messages saved locally.
+- Fullscreen game player and optional open-in-new-tab action.
 
-## Run it
-1. Extract the ZIP.
-2. Open the `Neo` folder.
-3. Double-click `index.html` to test it in your browser.
+IMPORTANT ABOUT GAME EMBEDS
+Some game hosts block iframe embedding or require their own official website.
+Those titles may need to open in a new tab. The six NEO mini-games are included
+as local files. This ZIP does not claim that every third-party title is embedded.
 
-## Publish with GitHub Pages or Cloudflare Pages
-Upload the files inside this folder to your repository (keep `index.html`, `style.css`, `app.js`, and `games.js` together). For Cloudflare Pages, use the repository and the root folder; no build command is needed.
+INSTALL / TEST
+1. Extract this ZIP.
+2. Keep index.html, style.css, app.js, and the games folder together.
+3. Open index.html to test, or upload the contents to your static hosting project.
+4. No build command, Node.js, database, or API key is required.
 
-This is a static website and does not need Node.js, a database, or an API key.
+GTA III
+A GTA III card is present, but the GTA3Web engine/data files are not bundled.
+Only add game files you are authorized to use.
+
+EMULATION
+An Emulation page is included as a placeholder. An emulator runtime and game files are not bundled in this version.
