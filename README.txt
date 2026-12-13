@@ -30,3 +30,7 @@ EMULATION
 An Emulation page is included as a placeholder. An emulator runtime and game files are not bundled in this version.
 
 Update: Rooftop Snipers now uses the supplied CrazyGames gameframe URL in NEO's embedded player. The hidden iframe style from the snippet is intentionally not used, so the game remains visible.
+
+
+EMULATION UPDATE
+The Emulation page now uses EmulatorJS from its official stable CDN. Choose a system, select a game file from your computer, and press Load Game. The game file is selected locally in your browser and is not uploaded to NEO. Optional BIOS files can be selected for systems that require them. NEO does not bundle ROMs or BIOS files. Use only homebrew or game files you are legally allowed to use. PSP is experimental and requires cross-origin isolation/SharedArrayBuffer support; it may not work on this deployment. An internet connection is required to load the EmulatorJS engine and core files.

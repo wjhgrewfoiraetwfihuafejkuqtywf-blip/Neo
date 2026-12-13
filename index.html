@@ -64,7 +64,58 @@
 
         <section class="page" id="page-emulation">
           <div class="page-heading"><div class="eyebrow">RETRO CORNER</div><h1>Emulation</h1><p>A place for your own homebrew and legally usable game files.</p></div>
-          <div class="music-panel emulation-panel"><div class="eyebrow">EMULATOR SETUP</div><h2>Retro gaming is on the roadmap.</h2><p>The current NEO pack includes the full browser-game library and six local arcade games. An emulator engine and game files are not bundled in this version. Only use homebrew games or files you have the rights to use.</p></div>
+          <div class="music-panel emulation-panel">
+            <div class="eyebrow">EMULATORJS PLAYER</div>
+            <h2>Load a retro game</h2>
+            <p>Choose a system, select a game file from your computer, then press Load Game. Your file stays on your device and is not uploaded to NEO.</p>
+            <div class="emulator-controls">
+              <label for="emulatorSystem">SYSTEM</label>
+              <select id="emulatorSystem">
+                <optgroup label="Nintendo">
+                  <option value="nes">NES</option>
+                  <option value="snes">Super Nintendo (SNES)</option>
+                  <option value="gb">Game Boy</option>
+                  <option value="gb">Game Boy Color</option>
+                  <option value="gba">Game Boy Advance</option>
+                  <option value="nds">Nintendo DS</option>
+                  <option value="n64">Nintendo 64</option>
+                </optgroup>
+                <optgroup label="Sony">
+                  <option value="psx">PlayStation 1</option>
+                  <option value="ppsspp">PlayStation Portable (experimental)</option>
+                </optgroup>
+                <optgroup label="Sega">
+                  <option value="segaMD">Sega Genesis / Mega Drive</option>
+                  <option value="segaMS">Sega Master System</option>
+                  <option value="segaGG">Sega Game Gear</option>
+                  <option value="segaCD">Sega CD</option>
+                  <option value="sega32x">Sega 32X</option>
+                  <option value="segaSaturn">Sega Saturn</option>
+                </optgroup>
+                <optgroup label="Atari and Arcade">
+                  <option value="atari2600">Atari 2600</option>
+                  <option value="a5200">Atari 5200</option>
+                  <option value="atari7800">Atari 7800</option>
+                  <option value="arcade">Arcade</option>
+                </optgroup>
+                <optgroup label="More systems">
+                  <option value="pce">TurboGrafx-16 / PC Engine</option>
+                  <option value="ws">WonderSwan</option>
+                  <option value="ngp">Neo Geo Pocket</option>
+                  <option value="vice_x64sc">Commodore 64</option>
+                  <option value="puae">Amiga</option>
+                </optgroup>
+              </select>
+              <label for="emulatorGameFile">GAME FILE</label>
+              <input id="emulatorGameFile" type="file" accept=".nes,.fds,.sfc,.smc,.gb,.gbc,.gba,.nds,.n64,.z64,.v64,.iso,.bin,.cue,.pbp,.chd,.md,.gen,.smd,.sms,.gg,.zip,.7z,.a26,.a52,.a78,.d64,.adf,.lha,.dos,.img,.ccd,.cso" />
+              <div class="emulator-file-name" id="emulatorFileName">No game file selected</div>
+              <details class="emulator-bios"><summary>Optional BIOS file (only if your system needs one)</summary><input id="emulatorBiosFile" type="file" /></details>
+              <div class="emulator-actions"><button class="primary-btn" id="launchEmulator">Load Game <span>→</span></button></div>
+              <p class="emulator-status" id="emulatorStatus" role="status" aria-live="polite">Ready. Select a system and a game file.</p>
+            </div>
+            <div class="emulator-stage" id="neoEmulator"><div class="emulator-placeholder"><span>▤</span><strong>NEO Emulator</strong><small>Your game will appear here.</small></div></div>
+            <div class="emulator-notes"><p><strong>Heads up:</strong> EmulatorJS loads its engine from its official CDN, so an internet connection is needed. Some systems require a BIOS file. PSP is experimental and requires browser isolation support; it may not run on every deployment. More demanding systems may also run slowly on older PCs.</p><p>Only load homebrew games or game files you are legally allowed to use. NEO does not include or provide game files or BIOS downloads.</p></div>
+          </div>
         </section>
 
         <section class="page" id="page-favorites">

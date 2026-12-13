@@ -207,3 +207,56 @@ if(addNeoMessage){addNeoMessage.addEventListener("click",()=>{const input=docume
 const neoMessageInput=document.getElementById("loadingMessageInput");
 if(neoMessageInput)neoMessageInput.addEventListener("keydown",e=>{if(e.key==="Enter")addNeoMessage.click();});
 renderNeoLoadingMessages();
+
+
+// EmulatorJS integration for the NEO Emulation page. Game files are read locally in the browser.
+(()=>{
+  const systemSelect=document.getElementById("emulatorSystem");
+  const gameInput=document.getElementById("emulatorGameFile");
+  const biosInput=document.getElementById("emulatorBiosFile");
+  const launchButton=document.getElementById("launchEmulator");
+  const status=document.getElementById("emulatorStatus");
+  const fileName=document.getElementById("emulatorFileName");
+  const stage=document.getElementById("neoEmulator");
+  if(!systemSelect||!gameInput||!launchButton||!stage)return;
+
+  gameInput.addEventListener("change",()=>{
+    fileName.textContent=gameInput.files&&gameInput.files[0]?gameInput.files[0].name:"No game file selected";
+  });
+
+  launchButton.addEventListener("click",()=>{
+    const gameFile=gameInput.files&&gameInput.files[0];
+    const core=systemSelect.value;
+    if(!gameFile){status.textContent="Choose a game file first.";return;}
+    if(core==="ppsspp"&&(!window.crossOriginIsolated||typeof SharedArrayBuffer==="undefined")){
+      status.textContent="PSP needs cross-origin isolation (SharedArrayBuffer), which this NEO site has not enabled. Other systems can still run.";
+      return;
+    }
+    status.textContent="Starting EmulatorJS… The first load may take a little while.";
+    launchButton.disabled=true;
+    launchButton.textContent="Loading…";
+    stage.innerHTML='<div id="game" style="width:100%;min-height:420px"></div>';
+
+    // Remove a previous loader script before starting another session.
+    document.querySelectorAll('script[data-neo-emulator="true"]').forEach(script=>script.remove());
+    ["EJS_player","EJS_gameName","EJS_gameUrl","EJS_core","EJS_pathtodata","EJS_startOnLoaded","EJS_biosUrl","EJS_threads","EJS_onGameStart"].forEach(key=>{try{delete window[key];}catch(_){window[key]=undefined;}});
+
+    window.EJS_player="#game";
+    window.EJS_gameName=gameFile.name.replace(/\.[^.]+$/,"");
+    window.EJS_gameUrl=gameFile;
+    window.EJS_core=core;
+    window.EJS_pathtodata="https://cdn.emulatorjs.org/stable/data/";
+    window.EJS_startOnLoaded=true;
+    window.EJS_biosUrl=biosInput.files&&biosInput.files[0]?biosInput.files[0]:"";
+    window.EJS_threads=core==="ppsspp";
+    window.EJS_onGameStart=()=>{status.textContent="Game started. Use the emulator controls to play.";launchButton.disabled=false;launchButton.innerHTML='Load Game <span>→</span>';};
+
+    const loader=document.createElement("script");
+    loader.src="https://cdn.emulatorjs.org/stable/data/loader.js";
+    loader.async=true;
+    loader.dataset.neoEmulator="true";
+    loader.onload=()=>{status.textContent="EmulatorJS engine loaded. The game core is starting…";launchButton.disabled=false;launchButton.innerHTML='Load Game <span>→</span>';};
+    loader.onerror=()=>{status.textContent="EmulatorJS could not load. Check your internet connection or try again later.";launchButton.disabled=false;launchButton.innerHTML='Load Game <span>→</span>';};
+    document.body.appendChild(loader);
+  });
+})();
