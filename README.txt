@@ -28,3 +28,5 @@ Only add game files you are authorized to use.
 
 EMULATION
 An Emulation page is included as a placeholder. An emulator runtime and game files are not bundled in this version.
+
+Update: Rooftop Snipers now uses the supplied CrazyGames gameframe URL in NEO's embedded player. The hidden iframe style from the snippet is intentionally not used, so the game remains visible.

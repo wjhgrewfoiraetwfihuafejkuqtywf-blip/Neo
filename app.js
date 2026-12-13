@@ -70,7 +70,7 @@ const games = [
   {name:"Riddle School 2",category:"Puzzle",icon:"\ud83c\udfeb",url:"https://www.newgrounds.com/portal/view/358489",externalOnly:true},
   {name:"Riddle School 3",category:"Puzzle",icon:"\ud83c\udfeb",url:"https://www.newgrounds.com/portal/view/401087",externalOnly:true},
   {name:"Rocket League",category:"Sports",icon:"\ud83d\ude97",url:"https://rocketleague.com/",externalOnly:true},
-  {name:"Rooftop Snipers",category:"Action",icon:"\ud83c\udfaf",url:"https://www.crazygames.com/game/rooftop-snipers",externalOnly:true},
+  {name:"Rooftop Snipers",category:"Action",icon:"\ud83c\udfaf",url:'https://rooftop-snipers.game-files.crazygames.com/gameframe/up-aps/aps-script-1.4.21.html?game_slug=rooftop-snipers&apsType=unity&unityRawIDBId=https://rooftop-snipers.game-files.crazygames.com/unity/unity2020'},
   {name:"Slick Engine",category:"Racing",icon:"\ud83c\udfce\ufe0f",url:"https://www.crazygames.com/",externalOnly:true},
   {name:"Small World Cup",category:"Sports",icon:"\u26bd",url:"https://www.crazygames.com/",externalOnly:true},
   {name:"The Impossible Quiz",category:"Trivia",icon:"\u2753",url:"https://www.newgrounds.com/portal/view/365143",externalOnly:true},
@@ -88,7 +88,6 @@ const games = [
   {name:"NEO Memory",category:"Puzzle",icon:"🧠",url:"./games/local-arcade/index.html?game=memory",local:true},
   {name:"NEO Dodge",category:"Challenge",icon:"⚡",url:"./games/local-arcade/index.html?game=dodge",local:true},
   {name:"NEO Reaction",category:"Arcade",icon:"⏱️",url:"./games/local-arcade/index.html?game=reaction",local:true},
-  {name:"Grand Theft Auto III",category:"Action",icon:"🚗",url:"./games/gta3/index.html",local:true}
 ];
 
 const $ = s => document.querySelector(s);
