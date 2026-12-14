@@ -4,8 +4,8 @@ GAME LIBRARY
 - BitLife
 - Subway Surfers
 - Geometry Dash Lite
-
-The Games page, featured games, search, category filters, favorites, and recent-game sections now use only these three titles. Other site features are preserved.
+- Drive Mad
+- Ragdoll
 
 OTHER FEATURES PRESERVED
 - Seasonal themes and automatic holiday theme selection.
@@ -16,7 +16,7 @@ OTHER FEATURES PRESERVED
 - EmulatorJS page.
 
 GAME EMBEDS
-The three games use their existing hosted page URLs. A game host may change its page or block iframe embedding, which can affect playback independently of NEO.
+The five games use their existing hosted page URLs, including direct game pages for Drive Mad and Ragdoll. A game host may change its page or block iframe embedding, which can affect playback independently of NEO.
 
 INSTALL / TEST
 1. Extract this ZIP.

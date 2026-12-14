@@ -2,7 +2,8 @@ const games = [
   {name:"Subway Surfers",category:"Runner",icon:"🚇",url:"https://frogiesarcade.net/cdn/projects/subway-surfers/"},
   {name:"Geometry Dash Lite",category:"Platformer",icon:"🟩",url:"https://frogiesarcade.net/stuff/selfhosted/gdlite/"},
   {name:"BitLife",category:"Simulation",icon:"📱",url:"https://crackstuff.pages.dev/games/bitlife/"},
-  {name:"Drive Mad",category:"Racing",icon:"🚙",url:"https://frogiesarcade.net/cdn/projects/drive-mad/"}
+  {name:"Drive Mad",category:"Racing",icon:"🚙",url:"https://frogiesarcade.net/cdn/projects/drive-mad/"},
+  {name:"Ragdoll",category:"Physics",icon:"🤸",url:"https://frogiesarcade.net/stuff/selfhosted/ragdoll/index.html"}
 ];
 
 const $ = s => document.querySelector(s);
