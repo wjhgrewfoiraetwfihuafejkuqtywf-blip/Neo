@@ -35,7 +35,7 @@ const games = [
   {name:"FNF Legacy",category:"Rhythm",icon:"\ud83c\udfa4",url:"https://www.newgrounds.com/portal/view/770371",externalOnly:true},
   {name:"Football Bros",category:"Sports",icon:"\ud83c\udfc8",url:"https://footballbros.io/",externalOnly:true},
   {name:"Among Us",category:"Action",icon:"\ud83d\ude80",url:"https://amongusplay.online/",externalOnly:true},
-  {name:"BitLife",category:"Simulation",icon:"\ud83d\udcf1",url:"https://bitlifeonline.github.io/",externalOnly:true},
+  {name:"BitLife",category:"Simulation",icon:"\ud83d\udcf1",url:"https://frogiesarcade.net/stuff/selfhosted/bitlife/"},
   {name:"Bloons TD",category:"Strategy",icon:"\ud83c\udf88",url:"https://ninjakiwi.com/Games/Mobile/Bloons-TD-5.html",externalOnly:true},
   {name:"Bloxorz",category:"Puzzle",icon:"\ud83e\uddca",url:"https://www.coolmathgames.com/0-bloxorz",externalOnly:true},
   {name:"Bottle Flip",category:"Arcade",icon:"\ud83c\udf7e",url:"https://www.coolmathgames.com/0-bottle-flip",externalOnly:true},
@@ -136,7 +136,7 @@ function playGame(name){
   const direct=g.url;
   recentGames.splice(recentGames.indexOf(g.name),1);recentGames.unshift(g.name);recentGames.splice(8);
   localStorage.setItem("neoRecent",JSON.stringify(recentGames));
-  $("#playingTitle").textContent=g.name;$("#frameNote").textContent=g.local?"This game is included in NEO and runs from its own files.":g.name==="Cookie Clicker"?"Cookie Clicker is loading inside NEO from its official DashNet site. If the game area stays blank, the site or browser may prevent embedding; use Open in new tab.":"If the game does not load here, use “Open in new tab”. Some game hosts block iframe playback. If that happens, the game may show an error or blank area.";$("#gameFrame").src=direct;
+  $("#playingTitle").textContent=g.name;$("#frameNote").textContent=g.local?"This game is included in NEO and runs from its own files.":g.name==="Cookie Clicker"?"Cookie Clicker is loading inside NEO from its official DashNet site. If the game area stays blank, the site or browser may prevent embedding; use Open in new tab.":g.name==="BitLife"?"BitLife is loading from the Frogies Arcade page shown in your screenshot. The host may change or block embedding, so use Open in new tab if needed.":"If the game does not load here, use “Open in new tab”. Some game hosts block iframe playback. If that happens, the game may show an error or blank area.";$("#gameFrame").src=direct;
   $("#openExternal").onclick=()=>window.open(direct,"_blank","noopener");
   $("#playerFavorite").textContent=favorites.has(g.name)?"★":"☆";
   $("#playerFavorite").classList.toggle("saved",favorites.has(g.name));

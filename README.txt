@@ -36,3 +36,6 @@ EMULATION UPDATE
 The Emulation page now uses EmulatorJS from its official stable CDN. Choose a system, select a game file from your computer, and press Load Game. The game file is selected locally in your browser and is not uploaded to NEO. Optional BIOS files can be selected for systems that require them. NEO does not bundle ROMs or BIOS files. Use only homebrew or game files you are legally allowed to use. PSP is experimental and requires cross-origin isolation/SharedArrayBuffer support; it may not work on this deployment. An internet connection is required to load the EmulatorJS engine and core files.
 
 NEO:movies: Added poster-style cards for two U.S. public-domain classic films with an Internet Archive embedded player, plus an official link to Plex free movies. Plex catalog titles play on Plex; its full catalog is not embedded in NEO.
+
+BITLIFE UPDATE
+The BitLife game card now loads the Frogies Arcade BitLife page in NEO's shared embedded game player. The temporary blob: script shown in browser developer tools is not used because blob URLs are session-specific. Frogies Arcade may change its page or restrict iframe embedding at any time.
