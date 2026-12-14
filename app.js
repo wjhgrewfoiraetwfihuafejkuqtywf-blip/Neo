@@ -15,7 +15,7 @@ const games = [
   {name:"Subway Surfers",category:"Runner",icon:"🚇",url:"https://frogiesarcade.net/cdn/projects/subway-surfers/"},
   {name:"Moto X3M",category:"Racing",icon:"🏍️",url:"https://www.coolmathgames.com/0-moto-x3m"},
   {name:"Slope",category:"Arcade",icon:"🔴",url:"https://slope-game.github.io/"},
-  {name:"Geometry Dash",category:"Platformer",icon:"🟩",url:"https://geometrydash.io/"},
+  {name:"Geometry Dash Lite",category:"Platformer",icon:"🟩",url:"https://frogiesarcade.net/stuff/selfhosted/gdlite/"},
   {name:"Happy Wheels",category:"Physics",icon:"🚲",url:"https://www.totaljerkface.com/happy_wheels.tjf"},
   {name:"Fireboy and Watergirl",category:"Puzzle",icon:"🔥",url:"https://www.coolmathgames.com/0-fireboy-and-water-girl-in-the-forest-temple"},
   {name:"Vex 7",category:"Platformer",icon:"🥷",url:"https://www.coolmathgames.com/0-vex-7"},
