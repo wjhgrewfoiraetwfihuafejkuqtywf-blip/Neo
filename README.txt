@@ -6,6 +6,8 @@ GAME LIBRARY
 - Geometry Dash Lite
 - Drive Mad
 - Ragdoll
+- Bacon May Die
+- Clustertruck
 
 OTHER FEATURES PRESERVED
 - Seasonal themes and automatic holiday theme selection.
@@ -16,7 +18,7 @@ OTHER FEATURES PRESERVED
 - EmulatorJS page.
 
 GAME EMBEDS
-The five games use their existing hosted page URLs, including direct game pages for Drive Mad and Ragdoll. A game host may change its page or block iframe embedding, which can affect playback independently of NEO.
+The games use their existing hosted page URLs, including direct game pages for Drive Mad, Ragdoll, Bacon May Die, and Clustertruck. A game host may change its page or block iframe embedding, which can affect playback independently of NEO.
 
 INSTALL / TEST
 1. Extract this ZIP.

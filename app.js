@@ -4,7 +4,8 @@ const games = [
   {name:"BitLife",category:"Simulation",icon:"📱",url:"https://crackstuff.pages.dev/games/bitlife/"},
   {name:"Drive Mad",category:"Racing",icon:"🚙",url:"https://frogiesarcade.net/cdn/projects/drive-mad/"},
   {name:"Ragdoll",category:"Physics",icon:"🤸",url:"https://frogiesarcade.net/stuff/selfhosted/ragdoll/index.html"},
-  {name:"Bacon May Die",category:"Action",icon:"🥓",url:"https://frogiesarcade.net/stuff/selfhosted/bacon-may-die"}
+  {name:"Bacon May Die",category:"Action",icon:"🥓",url:"https://frogiesarcade.net/stuff/selfhosted/bacon-may-die"},
+  {name:"Clustertruck",category:"Platformer",icon:"🚚",url:"https://frogiesarcade.net/stuff/selfhosted/clustertruck/index.html"}
 ];
 
 const $ = s => document.querySelector(s);
