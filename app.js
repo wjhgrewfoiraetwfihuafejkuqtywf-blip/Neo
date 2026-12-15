@@ -3,7 +3,8 @@ const games = [
   {name:"Geometry Dash Lite",category:"Platformer",icon:"🟩",url:"https://frogiesarcade.net/stuff/selfhosted/gdlite/"},
   {name:"BitLife",category:"Simulation",icon:"📱",url:"https://crackstuff.pages.dev/games/bitlife/"},
   {name:"Drive Mad",category:"Racing",icon:"🚙",url:"https://frogiesarcade.net/cdn/projects/drive-mad/"},
-  {name:"Ragdoll",category:"Physics",icon:"🤸",url:"https://frogiesarcade.net/stuff/selfhosted/ragdoll/index.html"}
+  {name:"Ragdoll",category:"Physics",icon:"🤸",url:"https://frogiesarcade.net/stuff/selfhosted/ragdoll/index.html"},
+  {name:"Bacon May Die",category:"Action",icon:"🥓",url:"https://frogiesarcade.net/stuff/selfhosted/bacon-may-die"}
 ];
 
 const $ = s => document.querySelector(s);
