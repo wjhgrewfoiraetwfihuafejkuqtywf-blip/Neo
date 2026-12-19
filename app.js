@@ -126,25 +126,6 @@ const neoMessageInput=document.getElementById("loadingMessageInput");
 if(neoMessageInput)neoMessageInput.addEventListener("keydown",e=>{if(e.key==="Enter")addNeoMessage.click();});
 renderNeoLoadingMessages();
 
-
-// Neo:movies — embedded public-domain feature films plus an official Plex catalog link.
-(()=>{
-  const grid=document.getElementById("movieGrid");
-  const search=document.getElementById("movieSearch");
-  const count=document.getElementById("movieCount");
-  const panel=document.getElementById("moviePlayerPanel");
-  const frame=document.getElementById("movieFrame");
-  const title=document.getElementById("moviePlayingTitle");
-  const close=document.getElementById("closeMoviePlayer");
-  if(!grid||!panel||!frame)return;
-  const cards=[...grid.querySelectorAll(".movie-card")];
-  function filterMovies(){const q=(search?.value||"").trim().toLowerCase();let shown=0;cards.forEach(card=>{const match=(card.dataset.title+" "+card.dataset.genre).toLowerCase().includes(q);card.hidden=!match;if(match)shown++;});if(count)count.textContent=shown+" MOVIE"+(shown===1?"":"S");}
-  search?.addEventListener("input",filterMovies);
-  grid.addEventListener("click",e=>{const btn=e.target.closest("[data-movie]");if(!btn)return;const id=btn.dataset.movie;title.textContent=btn.dataset.title||"Now Playing";frame.src="https://archive.org/embed/"+encodeURIComponent(id);panel.hidden=false;panel.scrollIntoView({behavior:"smooth",block:"start"});});
-  close?.addEventListener("click",()=>{frame.src="about:blank";panel.hidden=true;});
-  filterMovies();
-})();
-
 // EmulatorJS integration for the NEO Emulation page. Game files are read locally in the browser.
 (()=>{
   const systemSelect=document.getElementById("emulatorSystem");

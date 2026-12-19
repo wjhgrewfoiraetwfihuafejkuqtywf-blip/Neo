@@ -23,7 +23,7 @@
         <button class="nav-link" data-page="games"><span>▣</span> Games</button>
         <button class="nav-link" data-page="music"><span>♫</span> Music</button>
         <button class="nav-link" data-page="emulation"><span>▤</span> Emulation</button>
-        <button class="nav-link" data-page="movies"><span>▻</span> Neo:movies</button>
+
         <button class="nav-link" data-page="favorites"><span>★</span> Favorites</button>
         <div class="sidebar-bottom"><span class="status-dot"></span> NEO is ready</div>
       </aside>
@@ -117,31 +117,6 @@
             <div class="emulator-stage" id="neoEmulator"><div class="emulator-placeholder"><span>▤</span><strong>NEO Emulator</strong><small>Your game will appear here.</small></div></div>
             <div class="emulator-notes"><p><strong>Heads up:</strong> EmulatorJS loads its engine from its official CDN, so an internet connection is needed. Some systems require a BIOS file. PSP is experimental and requires browser isolation support; it may not run on every deployment. More demanding systems may also run slowly on older PCs.</p><p>Only load homebrew games or game files you are legally allowed to use. NEO does not include or provide game files or BIOS downloads.</p></div>
           </div>
-        </section>
-
-        <section class="page" id="page-movies">
-          <div class="page-heading"><div class="eyebrow">THE MOVIE LIBRARY</div><h1>Neo:movies</h1><p>Choose a poster to play a full movie in NEO, or browse Plex's free catalog.</p></div>
-          <div class="movie-toolbar"><input id="movieSearch" type="search" placeholder="Search movies..." autocomplete="off"><span id="movieCount">2 MOVIES</span></div>
-          <div class="movie-grid" id="movieGrid">
-            <article class="movie-card" data-title="His Girl Friday" data-genre="Comedy Romance">
-              <button class="movie-poster poster-girlfriday" type="button" data-movie="his_girl_friday" data-title="His Girl Friday (1940)" aria-label="Play His Girl Friday">
-                <span class="poster-kicker">A CLASSIC COMEDY</span><strong>HIS GIRL<br>FRIDAY</strong><span class="poster-year">1940 · 92 MIN</span>
-              </button>
-              <div class="movie-card-info"><div><h3>His Girl Friday</h3><p>1940 · Comedy / Romance</p></div><button class="primary-btn movie-play" data-movie="his_girl_friday" data-title="His Girl Friday (1940)">Play movie →</button></div>
-            </article>
-            <article class="movie-card" data-title="The General" data-genre="Comedy Adventure">
-              <button class="movie-poster poster-general" type="button" data-movie="TheGeneral" data-title="The General (1926)" aria-label="Play The General">
-                <span class="poster-kicker">BUSTER KEATON</span><strong>THE<br>GENERAL</strong><span class="poster-year">1926 · SILENT COMEDY</span>
-              </button>
-              <div class="movie-card-info"><div><h3>The General</h3><p>1926 · Silent Comedy / Adventure</p></div><button class="primary-btn movie-play" data-movie="TheGeneral" data-title="The General (1926)">Play movie →</button></div>
-            </article>
-          </div>
-          <div class="plex-banner"><div><div class="eyebrow">MORE TO WATCH</div><h2>Plex — Free Movies & TV</h2><p>Browse Plex's licensed, ad-supported catalog. Its catalog changes over time and Plex playback opens on Plex rather than inside NEO.</p></div><a class="primary-btn plex-link" href="https://watch.plex.tv/on-demand" target="_blank" rel="noopener noreferrer">Browse Plex ↗</a></div>
-          <section class="movie-player-panel" id="moviePlayerPanel" hidden>
-            <div class="movie-player-heading"><div><div class="eyebrow">NOW PLAYING</div><h2 id="moviePlayingTitle">Movie</h2></div><button class="secondary-btn" id="closeMoviePlayer" type="button">Close player ×</button></div>
-            <div class="movie-video-wrap"><iframe id="movieFrame" title="Full movie player" src="" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-            <p class="movie-source-note">These classic films are presented through Internet Archive's player. Availability and playback quality depend on the archive host. Public-domain status noted here applies to the U.S.; rights can differ in other countries.</p>
-          </section>
         </section>
 
         <section class="page" id="page-favorites">
