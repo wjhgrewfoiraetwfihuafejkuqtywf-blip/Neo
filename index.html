@@ -8,13 +8,12 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <canvas id="neoParticles" class="neo-particles" aria-hidden="true"></canvas>
   <div class="neo-loader" id="neoLoader"><div class="loader-logo">NEO<span>.</span></div><p id="loaderMessage">Booting up the arcade...</p><div class="loader-bar"><i></i></div></div>
   <div class="app-shell">
     <header class="topbar">
       <a class="brand" href="#" data-page="home"><span class="brand-mark">T</span><span>NEO</span></a>
       <div class="address"><span class="status-dot"></span><span id="addressText">neo://home</span></div>
-      <button class="icon-btn" id="themeButton" title="Change theme" aria-label="Change theme">◐</button>
+      <button class="icon-btn" id="themeButton" title="NEO settings" aria-label="NEO settings">⚙</button>
     </header>
 
     <div class="layout">
@@ -138,9 +137,7 @@
 
   <div class="modal hidden" id="themeModal" role="dialog" aria-modal="true" aria-labelledby="themeTitle">
     <div class="modal-card">
-      <div class="modal-head"><div><div class="eyebrow">MAKE IT YOURS</div><h2 id="themeTitle">Appearance</h2></div><button class="icon-btn" id="closeTheme" aria-label="Close">×</button></div>
-      <label class="auto-theme"><input type="checkbox" id="autoTheme" checked> Automatically use seasonal themes</label>
-      <div class="theme-list" id="themeList"></div>
+      <div class="modal-head"><div><div class="eyebrow">NEO SETTINGS</div><h2 id="themeTitle">Loading messages</h2></div><button class="icon-btn" id="closeTheme" aria-label="Close">×</button></div>
       <div class="loading-settings"><div class="eyebrow">LOADING SCREEN</div><h3>Custom loading messages</h3><p>Add your own messages to the NEO startup screen.</p><div class="input-row"><input id="loadingMessageInput" type="text" maxlength="75" placeholder="e.g. Waking up the pixels..."><button class="primary-btn" id="addLoadingMessage">Add message</button></div><div id="customMessageList" class="custom-message-list"></div></div>
     </div>
   </div>
