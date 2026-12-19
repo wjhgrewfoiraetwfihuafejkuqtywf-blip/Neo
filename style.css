@@ -28,3 +28,19 @@ body{background:var(--wallpaper),var(--bg);background-attachment:fixed}
 
 /* NEO EmulatorJS page */
 .emulation-panel{max-width:none;padding:24px}.emulator-controls{display:grid;gap:9px;max-width:560px;margin:18px 0 20px}.emulator-controls>label{font:10px 'DM Mono',monospace;letter-spacing:.14em;color:var(--muted);margin-top:4px}.emulator-controls select,.emulator-controls input[type=file]{width:100%;max-width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:#111722;color:var(--text);font:12px Manrope}.emulator-file-name{font:10px 'DM Mono',monospace;color:var(--muted);overflow-wrap:anywhere}.emulator-bios{border:1px solid var(--line);border-radius:9px;padding:10px 12px;color:var(--muted);font-size:11px}.emulator-bios summary{cursor:pointer}.emulator-bios input{margin-top:10px}.emulator-actions{display:flex;gap:8px}.emulator-status{font-size:11px;color:var(--accent2);margin:0;min-height:18px}.emulator-stage{width:100%;min-height:420px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#05070a;position:relative}.emulator-stage #game,.emulator-stage #game>*{width:100%;min-height:420px}.emulator-stage canvas{max-width:100%;height:auto}.emulator-placeholder{min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--muted)}.emulator-placeholder span{font-size:42px;color:var(--accent)}.emulator-placeholder strong{font-size:15px;color:var(--text)}.emulator-placeholder small{font-size:11px}.emulator-notes{margin-top:16px;max-width:950px;color:var(--muted);font-size:11px;line-height:1.65}.emulator-notes p{margin:7px 0}.emulator-notes strong{color:var(--text)}@media(max-width:650px){.emulation-panel{padding:16px}.emulator-stage,.emulator-stage #game,.emulator-stage #game>*{min-height:330px}.emulator-placeholder{min-height:330px}}
+
+
+/* NEO live particle background */
+.neo-particles{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:0;
+  opacity:.58;
+}
+.app-shell{position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){
+  .neo-particles{display:none}
+}

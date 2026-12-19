@@ -14,7 +14,6 @@ OTHER FEATURES PRESERVED
 - SoundCloud player.
 - Custom loading messages saved locally.
 - Fullscreen game player and optional open-in-new-tab action.
-- Neo:movies section.
 - EmulatorJS page.
 
 GAME EMBEDS

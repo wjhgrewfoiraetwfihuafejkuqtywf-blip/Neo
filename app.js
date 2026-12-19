@@ -177,3 +177,45 @@ renderNeoLoadingMessages();
     document.body.appendChild(loader);
   });
 })();
+
+
+// Lightweight NEO floating-particle background.
+(()=>{
+  const canvas=document.getElementById("neoParticles");
+  if(!canvas||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const ctx=canvas.getContext("2d");
+  if(!ctx)return;
+  let width=0,height=0,particles=[];
+  const count=()=>Math.min(48,Math.max(22,Math.round(width/32)));
+  function resize(){
+    const dpr=Math.min(window.devicePixelRatio||1,1.5);
+    width=window.innerWidth;height=window.innerHeight;
+    canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    particles=Array.from({length:count()},()=>({
+      x:Math.random()*width,y:Math.random()*height,
+      r:1+Math.random()*1.8,
+      vx:(Math.random()-.5)*.22,
+      vy:-.12-Math.random()*.24,
+      alpha:.18+Math.random()*.38
+    }));
+  }
+  function draw(){
+    ctx.clearRect(0,0,width,height);
+    for(const p of particles){
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.y<-8){p.y=height+8;p.x=Math.random()*width;}
+      if(p.x<-8)p.x=width+8;
+      if(p.x>width+8)p.x=-8;
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle=`rgba(116,145,255,${p.alpha})`;
+      ctx.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+  resize();
+  window.addEventListener("resize",resize,{passive:true});
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)resize();});
+  draw();
+})();
